@@ -14,7 +14,7 @@ I build tools that let people check how an AI system reached an answer. At Chapm
 
 ## OpenClaw contributions
 
-I contributed to **85+ merged PRs in OpenClaw’s core repository**. I [opened 55](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+is%3Amerged+author%3Ajjjhenriksen), and [30+ opened by RoboClaw](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+is%3Amerged+author%3Aroboclaw-bot+in%3Abody+jjjhenriksen) credit my work, including co-authorship, bug reports, feature requests and testing. Two I’d start with:
+I contributed to **95+ merged PRs in OpenClaw’s core repository**. I [opened 55](https://github.com/openclaw/openclaw/pulls?q=is%3Amerged+author%3Ajjjhenriksen). At least 40 others credit my work, from [co-authorship](https://github.com/openclaw/openclaw/pull/125058) and [testing](https://github.com/openclaw/openclaw/pull/199299) to [bug reports](https://github.com/openclaw/openclaw/pull/230074) and feature requests. Two I’d start with:
 
 - [Render LaTeX in Control UI messages](https://github.com/openclaw/openclaw/pull/144324) so readers can see equations in context.
 - [Restore replies after Codex child session recovery](https://github.com/openclaw/openclaw/pull/177564) so the parent conversation can continue.
