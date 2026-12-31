@@ -2,9 +2,22 @@
 
 **Data Science ’28 @ Chapman University · Break Through Tech AI Fellow · Community Staff @ [OpenClaw](https://github.com/openclaw)**
 
-I build reliable AI tools and accessible software, with interests in inference systems, retrieval, and formal verification.
+I build tools that let people check how an AI system reached an answer. At Chapman, I administer [PantherClaw](https://github.com/pantherclaw-bot), the AI engineering assistant for ENGR 100.
 
-My work sits at the intersection of HCI, accessibility, developer experience, reliable agent systems, formal methods, and scientific computing. I care about making evidence, system state, privacy boundaries, and failure behavior visible to the people using AI.
+## Featured work
+
+- [Iron Bird](https://github.com/jjjhenriksen/iron-bird) — When a design changes, which conclusions still hold? Review a claim, check its evidence and replay the decision. [Try it](https://jacquelinehenriksen.com/iron-bird/)
+- [PantherClaw](https://github.com/pantherclaw-bot) — The course assistant for ENGR 100: AI Engineering Tools at Chapman University.
+- [MLX Decisions](https://github.com/jjjhenriksen/mlx-decisions) — I compare decision scores and latency on Apple Silicon as I change how queries share prefixes and run in batches.
+- [Alpöge Lean Replay](https://github.com/rohanarun/alpoge-rh-replay/pull/29433) — I ported 52 modules to Lean 4.36. Of those, 49 built unchanged and three needed proof edits.
+- [Shape-Note Atlas](https://github.com/jjjhenriksen/shapenote-atlas) — Explore shape-note music through an [interactive atlas](https://jacquelinehenriksen.com/shape-note/atlas/).
+
+## OpenClaw contributions
+
+[55 merged pull requests in the core repository](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+is%3Amerged+author%3Ajjjhenriksen). Two I’d start with:
+
+- [Render LaTeX in Control UI messages](https://github.com/openclaw/openclaw/pull/144324) so readers can see equations in context.
+- [Restore replies after Codex child session recovery](https://github.com/openclaw/openclaw/pull/177564) so the parent conversation can continue.
 
 ## Break Through Tech AI Studio · KPMG-sponsored project
 
@@ -18,68 +31,15 @@ My contributions include citation metadata and index reconciliation, a retrieval
 
 **Certification:** Machine Learning Foundations Certificate — Cornell University, August 2026.
 
-## 🚀 Featured work
+## More projects
 
-### [Interactive Proof](https://github.com/jjjhenriksen/interactive-proof)
-
-An educational reading companion for mathematical papers, Lean formalizations, and grounded AI explanations. Readers can select a sentence, equation, or Lean declaration and ask for help without losing their place in the proof.
-
-The interface keeps four kinds of evidence distinct: what the paper states, what Lean formally verifies, prerequisite knowledge, and what the AI generates.
-
-**Built with:** TypeScript, Next.js, Lean 4, PDF.js, Playwright, and the OpenAI Responses API  
-[Try the live demo](https://interactive-proof.jjjhenriksen.chatgpt.site)
-
-### [OpenClaw Pet](https://github.com/jjjhenriksen/openclaw-pet)
-
-A cross-platform OpenClaw plugin that represents local and remote agent activity as animated desktop pets. Native overlays on macOS and Windows show allowlisted activity state while keeping prompts, credentials, tool arguments, model output, and internal errors off the display bridge.
-
-**Built with:** TypeScript, Swift, C#/.NET, WebView2, and OpenClaw
-
-### [The Shape-Note Atlas](https://github.com/jjjhenriksen/shapenote-atlas)
-
-A source-faithful Sacred Harp lookup workspace spanning eleven books and thousands of tune records. It combines corpus metadata, edition-specific source evidence, MusicXML scores, browser playback, transposition, and human-review queues without fabricating missing notation.
-
-[Open the Atlas](https://shapenote.jacquelinehenriksen.com/atlas/)
-
-### [Artemis Lost](https://github.com/jjjhenriksen/Artemis-Lost)
-
-🏆 **Entertainment Track Runner-Up — [PantherHacks 2026](https://pantherhacks.dev/winners)**
-
-A full-stack science-fiction mission simulator where human players and AI-controlled crew coordinate under pressure. An AI mission director responds to player decisions while the application maintains structured world state, crew dynamics, tactical handoffs, mission mechanics, and persistent saves.
-
-**Built with:** React, Vite, Node.js, Express, PostgreSQL, the OpenAI Responses API, and the Anthropic Messages API
-
-## Research and tools
-
-- [MLX Decisions](https://github.com/jjjhenriksen/mlx-decisions) — Apple Silicon decision inference with probability-parity checks and latency experiments.
+- [Vibes-R-Us](https://github.com/jjjhenriksen/vibes-r-us) — A makerspace display for printer queues, countdowns and announcements.
+- [Public Paper](https://publicpaper.org/) — I contribute checks of published research, including statistical results and citation metadata.
+- [Interactive Proof](https://github.com/jjjhenriksen/interactive-proof) — Compare an explanation with the passage behind it.
+- [OpenClaw Pet](https://github.com/jjjhenriksen/openclaw-pet) — A desktop companion that shows when an agent needs attention.
+- [Artemis Lost](https://github.com/jjjhenriksen/Artemis-Lost) — A lunar mission simulator where code controls outcomes and AI narrates them.
 - [Sacred Harp fine-tuning](https://github.com/jjjhenriksen/sacred-harp-finetune) — MLX-LM/LoRA training, evaluation, and grounded retrieval. [Presentation](https://jjjhenriksen.github.io/sacred-harp-finetune/)
 - [2D Hartree–Fock Lab](https://github.com/jjjhenriksen/hf2d-lab) — browser numerical methods with visible convergence and precision behavior in model 2D physics.
-
-## 🦞 Open-source contributions
-
-As an independent open-source contributor, I focus on developer experience, safer content workflows, reliable agent systems, and interfaces that adapt to how people actually work.
-
-### [OpenClaw](https://github.com/openclaw/openclaw)
-
-Selected merged work includes:
-
-- [Skill Workshop review-index repair](https://github.com/openclaw/openclaw/pull/142522), keeping durable review state consistent after updates
-- [Agent automation editing from Settings](https://github.com/openclaw/openclaw/pull/139782)
-- [Primary-user identity in the multi-agent profile hero](https://github.com/openclaw/openclaw/pull/136736)
-- [Native compaction serialization](https://github.com/openclaw/openclaw/pull/135441) and [restored subagent requester-settle recovery](https://github.com/openclaw/openclaw/pull/133057)
-- [Embedding-only managed-server support](https://github.com/openclaw/openclaw/pull/125383), [explicit system-agent configuration](https://github.com/openclaw/openclaw/pull/125377), and [inherited skill-allowlist visibility](https://github.com/openclaw/openclaw/pull/124429)
-- [Queued-message editing](https://github.com/openclaw/openclaw/pull/124298), [catalog-timeout classification](https://github.com/openclaw/openclaw/pull/124288), and [agent-owned multi-agent CLI operations](https://github.com/openclaw/openclaw/pull/123871)
-- [Bot-to-bot inbound dispatch](https://github.com/openclaw/openclaw/pull/119278), [restart recovery for deleted or unconfigured agent stores](https://github.com/openclaw/openclaw/pull/118023), [native ClickClack progress](https://github.com/openclaw/openclaw/pull/116683), [cron-reason preservation](https://github.com/openclaw/openclaw/pull/116566), [mention gating](https://github.com/openclaw/openclaw/pull/115484), and [ClickClack media delivery](https://github.com/openclaw/openclaw/pull/105775)
-
-### Open pull requests
-
-Follow my current work through live GitHub views, including drafts:
-
-- [Open PRs in my personal repositories](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Ajjjhenriksen+user%3Ajjjhenriksen&type=pullrequests)
-- [OpenClaw contributions](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+is%3Aopen+author%3Ajjjhenriksen)
-- [All open pull requests](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Ajjjhenriksen&type=pullrequests)
-
-Each view reflects the current status in GitHub as work is opened, merged, or closed.
 
 ### [ClickClack](https://github.com/openclaw/clickclack)
 
@@ -91,15 +51,6 @@ Each view reflects the current status in GitHub as work is opened, merged, or cl
 ### [Lossless Claw](https://github.com/Martian-Engineering/lossless-claw)
 
 - Fixed [delegated expansion reply collection](https://github.com/Martian-Engineering/lossless-claw/pull/1061) for current OpenClaw beta releases using the supported session-message API, with regression coverage.
-
-### Recent merged PR highlights · checked September 25, 2026
-
-- **OpenClaw:** [Coalesce progress-card refreshes](https://github.com/openclaw/openclaw/pull/153213), [guard generated-context sanitization](https://github.com/openclaw/openclaw/pull/153211), and [prevent Control UI hangs on malformed progress content](https://github.com/openclaw/openclaw/pull/147528).
-- **OpenClaw Pet:** [Show source health in pet status](https://github.com/jjjhenriksen/openclaw-pet/pull/25), [improve overlay accessibility](https://github.com/jjjhenriksen/openclaw-pet/pull/24), and [port the canonical Lobsterdex renderer](https://github.com/jjjhenriksen/openclaw-pet/pull/20).
-- **Hollow Square:** [Defer the notation renderer and story artwork](https://github.com/jjjhenriksen/hollow-square/pull/8) and [keep narrow screens readable](https://github.com/jjjhenriksen/hollow-square/pull/7).
-- **2D Hartree–Fock Lab:** [Improve SCF preconditioning and orbital eigenstates](https://github.com/jjjhenriksen/hf2d-lab/pull/43).
-
-[Browse all merged pull requests](https://github.com/pulls?q=is%3Apr%20author%3Ajjjhenriksen%20is%3Amerged).
 
 ## 🔬 Focus areas and tools
 
