@@ -1,4 +1,4 @@
-# Hi, I’m Jacqueline 👋
+[![Jacqueline Henriksen — Flight Log. An ASCII plane climbs over the mountains. Visit my portfolio.](./flight-log.png)](https://jacquelinehenriksen.com/)
 
 **Data Science ’28 @ Chapman University · Break Through Tech AI Fellow · Community Staff @ [OpenClaw](https://github.com/openclaw)**
 
